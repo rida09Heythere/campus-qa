@@ -29,8 +29,8 @@ Worst failures and next fixes:
 ## University fit score (`python score.py`)
 40% NIRF university score (overall institutional strength), 45% NIRF engineering score
 (technical base to adopt AI), 15% in pharmacy top 100 (several disciplines with their own data).
-Limits: secondary copy of NIRF 2026; no data on budget or buying intent; private/deemed status
-should be checked; MAHE's engineering score is that of its Manipal Institute of Technology.
+Limits: secondary copy of NIRF 2025; no data on budget or buying intent; private/deemed status
+is not verified against the UGC list; MAHE's engineering score is that of its Manipal Institute of Technology.
 
 ### Why these five are on top
 1. BITS Pilani (98.8): near the best in the list on both scores, plus pharmacy.

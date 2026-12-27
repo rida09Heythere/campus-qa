@@ -1,4 +1,4 @@
-"""Scores private universities. Data: NIRF 2026 scores as republished by
+"""Scores private universities. Data: NIRF 2025 scores as republished by
 distanceeducationschool.com/blog/nirf-ranking-list-top-universities/ (verify on nirfindia.org).
 Columns: university score, engineering score (0 = not in engineering top 100), in pharmacy top 100."""
 import csv
