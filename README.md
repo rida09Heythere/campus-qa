@@ -4,7 +4,7 @@
 1. Install Ollama (https://ollama.com) and Python 3.10+, then clone this repo.
 2. `ollama pull qwen2.5:0.5b && ollama pull all-minilm`
 3. `python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt`
-4. `MODE=hybrid MODEL=qwen2.5:0.5b streamlit run demo.py`
+4. `MODE=hybrid MODEL=qwen2.5:0.5b python web.py`
 
 ## Evaluate
 Answers and marks: results_keyword.csv, results_hybrid.csv, results_better.csv.
