@@ -1,21 +1,21 @@
-"""python evaluate.py run  -> answers; mark them by hand; python evaluate.py report FILE"""
-import csv, sys
+import csv, os, sys
 import app
 
 def run():
-    chunks = app.load()
-    rows = [r for r in csv.DictReader(open("questions.csv")) if r["question"].strip()]
+    name = f"results_{app.MODEL.split(':')[1]}.csv"
+    done = list(csv.DictReader(open(name))) if os.path.exists(name) else []
+    rows = list(csv.DictReader(open("questions.csv")))
     assert len(rows) == 25, f"Need 25 questions, found {len(rows)}"
-    app.call("generate", {"model": app.MODEL, "prompt": "hi", "stream": False})  # warm up
-    for r in rows:
+    chunks = app.load()
+    for r in rows[len(done):]:
         out, hits, secs = app.answer(r["question"], chunks)
         r.update(answer=out, pages=" ".join(str(h["page"]) for h in hits), seconds=round(secs, 2),
                  memory_mb=round(sum(m["size"] for m in app.call("ps")["models"]) / 1e6),
                  correct="", made_up="")
-        print(r["id"], r["seconds"], out[:70])
-    name = f"results_{app.MODE}.csv"
-    with open(name, "w", newline="") as f:
-        w = csv.DictWriter(f, rows[0].keys()); w.writeheader(); w.writerows(rows)
+        done.append(r)
+        with open(name, "w", newline="") as f:
+            w = csv.DictWriter(f, done[0].keys()); w.writeheader(); w.writerows(done)
+        print(r["id"], r["seconds"], out[:70], flush=True)
     print("Saved", name)
 
 def report(name):

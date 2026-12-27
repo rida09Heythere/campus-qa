@@ -1,0 +1,25 @@
+id,type,question,expected_answer,expected_page,answer,pages,seconds,memory_mb,correct,made_up
+1,easy,What is the total number of credits in the programme?,163,15,163,15 19 70,131.28,603,,
+2,easy,How many credits is one hour of lecture per week?,1,15,1 Hr.,15 79 20,75.26,603,,
+3,easy,How many credits are Engineering Science courses?,22,15,22,19 15 16,106.15,603,,
+4,easy,What does the code L stand for?,Lecture,16,"The code L stands for ""Learning.""",70 70 72,134.51,603,,
+5,easy,Which subject has the course code PC204?,stats analysis and computing,18,Computer Science and Engineering,149 147 7,101.79,603,,
+6,easy,Which textbooks are referred for Physics I in semester 1?,David Griffiths; Halliday; Bhattacharya and others,32,"The textbooks referred for Physics I in semester 1 are:
+
+1. Introduction to Electromagnetic Theory
+2. Introduction to Mechanics
+3. Quantum Mechanics for Engineers
+4. Astronomy and Astrophysics
+5. Oscillation, Waves and Optics",32 36 31,437.11,603,,
+7,easy,What are the course objectives of Basic Electrical Engineering?,,41,"The course objectives of Basic Electrical Engineering are:
+
+1. To apply differential and integral calculus to notions of curvature and to improper integrals.
+2. To explain the fallouts of Rolle’s Theorem that is fundamental to application of analysis to Engineering problems.
+3. To discuss the tool of power series and Fourier series for learning advanced Engineering Mathematics.
+4. To deal with functions of several variables that are essential in most branches of engineering.
+5. To use the essential tool of matrices and linear algebra in",42 41 116,712.6,603,,
+8,easy,What are the practicals in Workshop Manufacturing Practices in semester 2?,,62,"The practicals in Workshop Manufacturing Practices in semester 2 are:
+
+1. ES201 Applied Digital Logic Design
+2. ES203 Introduction to Data Structures and Algorithms",63 17 17,400.53,603,,
+9,easy,What is the list of practicals for Introduction to DSA in semester 3?,,79,"1. Implement random number generation using R/Python or MATLAB drawn from various distributions such as Uniform, Normal, Exponential etc.",70 37 93,221.2,603,,

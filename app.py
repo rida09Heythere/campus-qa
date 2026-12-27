@@ -10,7 +10,7 @@ NO = "NOT IN DOCUMENT"
 
 def call(path, body=None):
     data = json.dumps(body).encode() if body else None
-    with urllib.request.urlopen(urllib.request.Request(OLLAMA + path, data), timeout=600) as r:
+    with urllib.request.urlopen(urllib.request.Request(OLLAMA + path, data), timeout=1800) as r:
         return json.load(r)
 
 def embed(texts):
@@ -19,7 +19,7 @@ def embed(texts):
 def words(t):
     return re.findall(r"[a-z0-9]+", t.lower())
 
-def load(pdf="document.pdf", size=150, overlap=30):
+def load(pdf="document.pdf", size=80, overlap=15):
     chunks = []
     for n, page in enumerate(PdfReader(pdf).pages, 1):
         w = (page.extract_text() or "").split()
@@ -34,7 +34,7 @@ def load(pdf="document.pdf", size=150, overlap=30):
                 c["vec"] = v
     return chunks
 
-def search(q, chunks, k=3):
+def search(q, chunks, k=2):
     N = len(chunks)
     avg = sum(sum(c["tf"].values()) for c in chunks) / N
     df = Counter(t for c in chunks for t in c["tf"])
@@ -56,10 +56,10 @@ def answer(q, chunks):
     start = time.time()
     hits = search(q, chunks)
     ctx = "\n\n".join(f"[page {c['page']}] {c['text']}" for c in hits)
-    prompt = (f"Answer using ONLY the passages. Cite pages like [page 3]. "
+    prompt = (f"Answer using ONLY the passages. Cite pages like [page 3]. Answer in at most two short sentences. "
               f"If the passages do not contain the answer, reply exactly: {NO}\n\n{ctx}\n\nQuestion: {q}\nAnswer:")
     out = call("generate", {"model": MODEL, "prompt": prompt, "stream": False,
-                            "options": {"temperature": 0, "num_ctx": 4096}})["response"].strip()
+                            "options": {"temperature": 0, "num_ctx": 2048, "num_predict": 180}})["response"].strip()
     return out, hits, time.time() - start
 
 def ui():

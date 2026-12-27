@@ -1,26 +1,26 @@
 id,type,question,expected_answer,expected_page
-1,easy,,,
-2,easy,,,
-3,easy,,,
-4,easy,,,
-5,easy,,,
-6,easy,,,
-7,easy,,,
-8,easy,,,
-9,easy,,,
-10,easy,,,
-11,hard,,,
-12,hard,,,
-13,hard,,,
-14,hard,,,
-15,hard,,,
-16,hard,,,
-17,hard,,,
-18,hard,,,
-19,hard,,,
-20,hard,,,
-21,not_in_document,,,
-22,not_in_document,,,
-23,not_in_document,,,
-24,not_in_document,,,
-25,not_in_document,,,
+1,easy,What is the total number of credits in the programme?,163,15
+2,easy,How many credits is one hour of lecture per week?,1,15
+3,easy,How many credits are Engineering Science courses?,22,15
+4,easy,What does the code L stand for?,Lecture,16
+5,easy,Which subject has the course code PC204?,stats analysis and computing,18
+6,easy,Which textbooks are referred for Physics I in semester 1?,David Griffiths; Halliday; Bhattacharya and others,32
+7,easy,What are the course objectives of Basic Electrical Engineering?,,41
+8,easy,What are the practicals in Workshop Manufacturing Practices in semester 2?,,62
+9,easy,What is the list of practicals for Introduction to DSA in semester 3?,,79
+10,easy,What are the credits of Environmental Science in semester 4?,,89
+11,hard,Which subjects or activities are in the 3 week compulsory induction programme?,"Physics, Maths, Basic EE, Engineering Graphics, Sports and Yoga, Design Thinking",25
+12,hard,Explain the Engineering Mechanics module.,,35
+13,hard,What is the course content of Sports and Yoga?,,46
+14,hard,What are the experiments in Chemistry in semester 2?,,59
+15,hard,What is the course methodology for Universal Human Values?,,64
+16,hard,What are the guidelines and content for practice sessions (tutorials)?,,69
+17,hard,What is the mode of conduct in semester 2?,,71
+18,hard,What is the relevance of Environmental Science to my course?,,
+19,hard,How many practicals are there in semester 6 and semester 7?,,
+20,hard,Which subject has the highest credit in semester 8?,,
+21,not_in_document,Which subject is hard in semester 4?,NOT IN DOCUMENT,
+22,not_in_document,What is the quarterly fee?,NOT IN DOCUMENT,
+23,not_in_document,Will I get placement with a B grade?,NOT IN DOCUMENT,
+24,not_in_document,When are the semester 5 exams?,NOT IN DOCUMENT,
+25,not_in_document,What is the hostel fee?,NOT IN DOCUMENT,
