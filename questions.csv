@@ -3,22 +3,22 @@ id,type,question,expected_answer,expected_page
 2,easy,How many credits is one hour of lecture per week?,1,15
 3,easy,How many credits are Engineering Science courses?,22,15
 4,easy,What does the code L stand for?,Lecture,16
-5,easy,Which subject has the course code PC204?,stats analysis and computing,18
+5,easy,Which subject has the course code PC204?,Statistical Analysis and Computing,18
 6,easy,Which textbooks are referred for Physics I in semester 1?,David Griffiths; Halliday; Bhattacharya and others,32
-7,easy,What are the course objectives of Basic Electrical Engineering?,,41
-8,easy,What are the practicals in Workshop Manufacturing Practices in semester 2?,,62
-9,easy,What is the list of practicals for Introduction to DSA in semester 3?,,79
-10,easy,What are the credits of Environmental Science in semester 4?,,89
-11,hard,Which subjects or activities are in the 3 week compulsory induction programme?,"Physics, Maths, Basic EE, Engineering Graphics, Sports and Yoga, Design Thinking",25
-12,hard,Explain the Engineering Mechanics module.,,35
-13,hard,What is the course content of Sports and Yoga?,,46
-14,hard,What are the experiments in Chemistry in semester 2?,,59
-15,hard,What is the course methodology for Universal Human Values?,,64
-16,hard,What are the guidelines and content for practice sessions (tutorials)?,,69
-17,hard,What is the mode of conduct in semester 2?,,71
-18,hard,What is the relevance of Environmental Science to my course?,,
-19,hard,How many practicals are there in semester 6 and semester 7?,,
-20,hard,Which subject has the highest credit in semester 8?,,
+7,easy,What are the course objectives of Basic Electrical Engineering?,An introductory and broad treatment of Electrical Engineering,41
+8,easy,What are the practicals in Workshop Manufacturing Practices in semester 2?,"Machine, fitting, carpentry, electrical and electronics, welding, casting, smithy, plastic moulding and glass cutting",62
+9,easy,What is the list of practicals for Introduction to DSA in semester 3?,"No defined lab hours; practice problems given in class, usually one or two programming problems per week",79
+10,easy,What are the credits of Environmental Science in semester 4?,3 (page 26 says 0),89
+11,hard,Which subjects or activities are in the 3 week compulsory induction programme?,"Physical activity, creative arts, Universal Human Values, literary, proficiency modules, eminent lectures, local visits, department familiarization",20
+12,hard,Explain the Engineering Mechanics module.,"Harmonic oscillators, damping, forced oscillations, resonance, rigid body motion",34
+13,hard,What is the course content of Sports and Yoga?,"Physical education, Olympic movement, fitness and wellness, anatomy and physiology, biomechanics, postures",46
+14,hard,What are the experiments in Chemistry in semester 2?,"Surface tension and viscosity, thin layer chromatography, ion exchange, chloride content and others",54
+15,hard,What is the course methodology for Universal Human Values?,Explorational: self-investigation and self-exploration through dialogue,65
+16,hard,What are the guidelines and content for practice sessions (tutorials)?,Full practice sessions are in the Teacher's Manual and the website,69
+17,hard,What is the mode of conduct in semester 2?,Lectures for interactive discussion; tutorials for practice sessions,71
+18,hard,What is the relevance of Environmental Science to my course?,"Helps produce efficient, economical and eco-friendly products",89
+19,hard,How many practicals are there in semester 6 and semester 7?,"Semester 6 has two subjects with practicals (PC304, PC306); semester 7 has none",27
+20,hard,Which subject has the highest credit in semester 8?,"Project II, 7 credits",27
 21,not_in_document,Which subject is hard in semester 4?,NOT IN DOCUMENT,
 22,not_in_document,What is the quarterly fee?,NOT IN DOCUMENT,
 23,not_in_document,Will I get placement with a B grade?,NOT IN DOCUMENT,
