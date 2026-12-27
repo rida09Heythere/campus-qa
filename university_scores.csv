@@ -1,0 +1,26 @@
+rank,university,nirf_university,nirf_engineering,in_pharmacy_top100,fit_score
+1,BITS Pilani,67.24,67.02,1,98.8
+2,SRM Institute of Science and Technology,65.26,65.83,1,96.9
+3,Amrita Vishwa Vidyapeetham,67.05,62.46,1,95.7
+4,Chandigarh University,61.27,60.46,1,91.0
+5,"Amity University, Noida",59.68,58.53,1,88.8
+6,Kalasalingam Academy,58.37,59.03,1,88.4
+7,Lovely Professional University,57.77,55.99,1,86.0
+8,Vellore Institute of Technology,64.64,65.25,0,81.1
+9,Siksha O Anusandhan,63.14,62.58,0,78.5
+10,KIIT,62.87,58.79,0,75.8
+11,Saveetha (SIMATS),65.04,56.55,0,75.5
+12,Manipal Academy of Higher Education,69.25,52.55,0,75.3
+13,Chitkara University,49.32,47.34,1,75.3
+14,Thapar Institute,58.87,60.97,0,74.9
+15,KL University,58.87,58.95,0,73.6
+16,SASTRA,58.06,58.02,0,72.5
+17,Symbiosis International,59.16,56.22,0,71.9
+18,UPES,54.42,56.99,0,69.7
+19,Graphic Era University,53.92,55.26,0,68.2
+20,Manipal University Jaipur,51.57,52.69,0,65.2
+21,Sathyabama Institute,52.52,50.64,0,64.3
+22,Christ University,50.92,49.03,0,62.3
+23,Jain University,50.95,48.01,0,61.7
+24,Vignan's Foundation,50.06,48.27,0,61.3
+25,JSS Academy of Higher Education,60.0,0.0,1,49.7
